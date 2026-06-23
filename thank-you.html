@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>You're In! Check Your Inbox | Email Machine</title>
+<meta name="description" content="Welcome to Email Machine. Your AI-powered email machine is ready. Check your inbox to get started.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://incomeedge.shop/thank-you.html">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#03060F;
+  --bg2:#060C1A;
+  --card:rgba(255,255,255,0.04);
+  --card-border:rgba(255,255,255,0.08);
+  --blue-dark:#001F6B;
+  --blue-mid:#1255D8;
+  --blue-bright:#1E90FF;
+  --blue-light:#60B4FF;
+  --blue-glow:rgba(30,144,255,0.18);
+  --white:#F0F6FF;
+  --muted:#6B82A8;
+  --muted2:#3D5070;
+  --green:#10D48E;
+  --f-d:'Syne',sans-serif;
+  --f-b:'Plus Jakarta Sans',sans-serif;
+}
+html{scroll-behavior:smooth}
+body{
+  font-family:var(--f-b);
+  background:var(--bg);
+  color:var(--white);
+  line-height:1.65;
+  min-height:100vh;
+  display:flex;flex-direction:column;
+  -webkit-font-smoothing:antialiased;
+}
+body::before{
+  content:'';position:fixed;inset:0;
+  background-image:
+    linear-gradient(rgba(30,144,255,.04) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(30,144,255,.04) 1px,transparent 1px);
+  background-size:52px 52px;
+  pointer-events:none;z-index:0;
+}
+h1,h2,h3{font-family:var(--f-d)}
+a{text-decoration:none}
+
+/* NAV */
+.nav{
+  position:sticky;top:0;z-index:200;
+  padding:14px 20px;
+  background:rgba(3,6,15,.9);
+  backdrop-filter:blur(20px);
+  border-bottom:1px solid rgba(30,144,255,.15);
+  display:flex;align-items:center;justify-content:center;
+}
+.nav-logo img{height:34px;width:auto}
+
+/* MAIN */
+main{
+  position:relative;z-index:1;
+  flex:1;display:flex;align-items:center;justify-content:center;
+  padding:52px 16px;
+}
+
+/* Ambient glow */
+main::before{
+  content:'';position:fixed;
+  left:50%;top:40%;transform:translate(-50%,-50%);
+  width:600px;height:600px;
+  background:radial-gradient(circle,rgba(30,144,255,.1) 0%,transparent 70%);
+  pointer-events:none;z-index:-1;
+}
+
+.ty-card{
+  max-width:580px;width:100%;
+  background:rgba(255,255,255,.035);
+  border:1px solid rgba(30,144,255,.2);
+  border-radius:24px;
+  padding:48px 36px;
+  text-align:center;
+  animation:fadeUp .65s ease both;
+  box-shadow:0 0 0 1px rgba(30,144,255,.08),0 32px 80px rgba(0,0,0,.5);
+}
+@keyframes fadeUp{
+  from{opacity:0;transform:translateY(24px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+/* Check circle */
+.check-wrap{
+  width:76px;height:76px;
+  background:rgba(16,212,142,.12);
+  border:2px solid rgba(16,212,142,.3);
+  border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  margin:0 auto 24px;
+  animation:pop .5s .3s ease both;
+}
+@keyframes pop{
+  0%{transform:scale(.6);opacity:0}
+  80%{transform:scale(1.1)}
+  100%{transform:scale(1);opacity:1}
+}
+.check-wrap svg{width:34px;height:34px;stroke:var(--green);stroke-width:2.5;fill:none}
+
+.ty-badge{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:6px 18px;
+  background:rgba(30,144,255,.1);
+  border:1px solid rgba(30,144,255,.3);
+  border-radius:50px;
+  font-size:.7rem;font-weight:700;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--blue-bright);
+  margin-bottom:20px;
+}
+
+.ty-card h1{
+  font-size:clamp(1.6rem,4vw,2.1rem);
+  font-weight:800;letter-spacing:-.04em;
+  margin-bottom:14px;
+}
+.ty-card h1 .hl{
+  background:linear-gradient(90deg,#60B4FF,#1E90FF);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+  background-clip:text;
+}
+.ty-card .sub{
+  font-size:.95rem;color:var(--muted);
+  line-height:1.82;margin-bottom:32px;
+}
+.ty-card .sub strong{color:var(--white)}
+
+/* Next steps */
+.next-title{
+  font-size:.68rem;font-weight:700;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--muted2);
+  margin-bottom:18px;
+}
+.next-list{list-style:none;display:flex;flex-direction:column;gap:14px;margin-bottom:36px}
+.next-list li{
+  display:flex;align-items:flex-start;gap:14px;
+  text-align:left;
+}
+.next-num{
+  min-width:30px;height:30px;
+  border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-family:var(--f-d);font-weight:800;font-size:.78rem;
+  flex-shrink:0;margin-top:2px;
+}
+.next-num.n1{background:rgba(30,144,255,.15);color:var(--blue-bright)}
+.next-num.n2{background:rgba(96,176,255,.12);color:#60B4FF}
+.next-num.n3{background:rgba(16,212,142,.12);color:var(--green)}
+.next-text{font-size:.9rem;color:var(--muted);line-height:1.65}
+.next-text strong{color:var(--white)}
+
+/* Divider */
+.divider{
+  width:100%;height:1px;
+  background:linear-gradient(90deg,transparent,rgba(30,144,255,.2),transparent);
+  margin:32px 0;
+}
+
+/* Share */
+.share-title{font-size:.83rem;color:var(--muted);margin-bottom:14px}
+.share-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.share-btn{
+  padding:10px 20px;
+  border-radius:50px;
+  font-family:var(--f-d);font-weight:700;font-size:.8rem;
+  border:1px solid rgba(30,144,255,.2);
+  background:rgba(30,144,255,.06);
+  color:var(--white);cursor:pointer;
+  transition:transform .2s,border-color .2s,background .2s;
+}
+.share-btn:hover{
+  transform:scale(1.04);
+  border-color:rgba(30,144,255,.45);
+  background:rgba(30,144,255,.14);
+}
+
+/* Back link */
+.back-link{
+  display:inline-flex;align-items:center;gap:6px;
+  margin-top:28px;
+  font-size:.82rem;color:var(--muted);
+  transition:color .2s;
+}
+.back-link:hover{color:var(--blue-bright)}
+.back-link::before{content:'←';margin-right:2px}
+
+/* FOOTER */
+footer{
+  position:relative;z-index:1;
+  padding:24px 20px;text-align:center;
+  border-top:1px solid rgba(255,255,255,.05);
+}
+footer p{font-size:.73rem;color:var(--muted2)}
+footer a{color:var(--blue-bright)}
+
+/* Mobile */
+@media(max-width:480px){
+  .ty-card{padding:32px 18px;border-radius:18px}
+  .nav{padding:12px 16px}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <a href="/" class="nav-logo">
+    <img src="logo.png" alt="Email Machine Logo">
+  </a>
+</nav>
+
+<!-- MAIN -->
+<main>
+  <div class="ty-card">
+
+    <div class="check-wrap">
+      <svg viewBox="0 0 24 24">
+        <polyline points="20 6 9 17 4 12"/>
+      </svg>
+    </div>
+
+    <div class="ty-badge">✓ You're In</div>
+
+    <h1>Check Your <span class="hl">Inbox Now.</span></h1>
+
+    <p class="sub">
+      Your first email is already on its way.<br>
+      <strong>Open it, read it, and take the first step</strong> toward
+      building the email machine that works for you — every single day.
+    </p>
+
+    <p class="next-title">Here's What Happens Next:</p>
+    <ul class="next-list">
+      <li>
+        <div class="next-num n1">1</div>
+        <div class="next-text">
+          <strong>Check your inbox</strong> — look for an email from Email Machine.
+          Not there? Check spam and mark it "Not Spam."
+        </div>
+      </li>
+      <li>
+        <div class="next-num n2">2</div>
+        <div class="next-text">
+          <strong>Open your welcome email</strong> — it has your first steps,
+          resources, and full access to everything inside the system.
+        </div>
+      </li>
+      <li>
+        <div class="next-num n3">3</div>
+        <div class="next-text">
+          <strong>Start building your machine</strong> — follow the steps, use the tools,
+          and put your email to work starting today.
+        </div>
+      </li>
+    </ul>
+
+    <div class="divider"></div>
+
+    <p class="share-title">Know someone who could use this? Share it:</p>
+    <div class="share-row">
+      <a href="https://www.facebook.com/sharer/sharer.php?u=https://incomeedge.shop"
+        target="_blank" rel="noopener" class="share-btn">📘 Facebook</a>
+      <a href="https://twitter.com/intent/tweet?url=https://incomeedge.shop&text=Build+your+email+machine+with+AI"
+        target="_blank" rel="noopener" class="share-btn">🐦 Twitter / X</a>
+      <a href="https://instagram.com/incomeedgeacademy"
+        target="_blank" rel="noopener" class="share-btn">📸 Instagram</a>
+    </div>
+
+    <a href="/" class="back-link">Back to Homepage</a>
+
+  </div>
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2025 Email Machine. All rights reserved. |
+    <a href="/privacy.html">Privacy Policy</a> &nbsp;·&nbsp;
+    <a href="/terms.html">Terms</a>
+  </p>
+</footer>
+
+</body>
+</html>
